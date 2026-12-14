@@ -28,6 +28,19 @@ footer{background:var(--deep);color:#dce5df;text-align:center;padding:25px;font-
 padding:15px 20px;border-radius:40px;box-shadow:0 5px 20px #0003;font-weight:800;display:flex;align-items:center;gap:9px}
 .whatsapp-float:hover{background:#1ebd5a;transform:translateY(-2px)}
 @media(max-width:600px){.whatsapp-float{right:14px;bottom:14px;padding:13px 16px;font-size:.9rem}}
+
+.vendor-section{max-width:none;background:#efe8dc;padding:68px 22px}
+.vendor-wrap{max-width:1150px;margin:auto;display:grid;grid-template-columns:1.35fr .65fr;gap:35px;align-items:center}
+.vendor-copy h2{font-size:clamp(2rem,4vw,3rem);color:var(--teal);margin:12px 0}
+.vendor-copy p{line-height:1.75;color:#536564;max-width:700px}
+.vendor-copy .btn{margin-top:12px}
+.vendor-wa{display:inline-block;margin:18px 0 0 15px;color:var(--teal);font-weight:700}
+.vendor-highlight{background:var(--teal);color:white;border-radius:20px;padding:34px;text-align:center}
+.vendor-icon{font-size:2.5rem;color:var(--gold)}
+.vendor-highlight h3{font-size:1.5rem;margin:12px 0}
+.vendor-highlight p{line-height:1.8;color:#e3e9e3}
+.vendor-highlight span{color:#ead7b2;font-size:.9rem}
+@media(max-width:800px){.vendor-wrap{grid-template-columns:1fr}.vendor-wa{margin-left:0;display:block}}
 </style></head><body>
 <a class="whatsapp-float" href="https://wa.me/919966040314?text=Hello%2C%20I%E2%80%99m%20enquiring%20about%20Sleep%20%26%20Living%20products." target="_blank" rel="noopener" aria-label="Chat with Sleep and Living on WhatsApp">☏ Chat on WhatsApp</a>\n<div class="top">SHOWROOM OPENING SOON · GOLA GOKARANNATH, UTTAR PRADESH</div>
 <header><nav class="nav">
@@ -50,6 +63,26 @@ padding:15px 20px;border-radius:40px;box-shadow:0 5px 20px #0003;font-weight:800
 <article class="card" id="bedding"><img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80" alt="Bedding and accessories" loading="lazy"><div class="info"><h3>Bedding &amp; Accessories</h3><p>Pillows, sheets, toppers and finishing touches.</p><b>COMING SOON</b></div></article>
 </div></section>
 <section><div class="panel"><div><div class="kicker">Something special is taking shape</div><h2>Your bedroom. Reimagined.</h2><p>We are getting our showroom ready to bring comfort, style and practical bedroom solutions together under one roof. Visit us soon for product displays, brand options and custom furniture enquiries.</p><a class="btn gold" href="mailto:support@sleepandlivings.com?subject=Opening%20Updates">Ask for opening updates</a></div><div class="stamp"><strong>COMING SOON</strong>GOLA GOKARANNATH<br><br>YOUR NEW BEDROOM DESTINATION</div></div></section>
+
+<section class="vendor-section" id="partner">
+  <div class="vendor-wrap">
+    <div class="vendor-copy">
+      <div class="kicker">For brands, manufacturers &amp; suppliers</div>
+      <h2>Would you like to partner with Sleep &amp; Living?</h2>
+      <p>We’re preparing a multi-brand bedroom and comfort showroom in Gola Gokarannath. If you manufacture, distribute or supply mattresses, beds, sofa beds, bedroom furniture, bedding or home-comfort products, we’d love to hear from you.</p>
+      <p>Share your product range, brand details and dealership or supply proposal with us. Let’s explore an opportunity to work together.</p>
+      <a class="btn gold" href="mailto:support@sleepandlivings.com?subject=Vendor%20%2F%20Brand%20Partnership%20Enquiry&body=Hello%20Sleep%20%26%20Living%2C%0A%0AI%20would%20like%20to%20explore%20a%20supplier%20or%20brand%20partnership.%0A%0ACompany%20%2F%20Brand%3A%0AProducts%3A%0AContact%20Person%3A%0APhone%3A%0AWebsite%20%2F%20Catalogue%3A%0A%0ARegards">Vendor / Supplier Enquiry</a>
+      <a class="vendor-wa" href="https://wa.me/919966040314?text=Hello%2C%20I%20am%20a%20vendor%20or%20brand%20representative%20interested%20in%20working%20with%20Sleep%20%26%20Living." target="_blank" rel="noopener">Or connect with us on WhatsApp ↗</a>
+    </div>
+    <div class="vendor-highlight">
+      <div class="vendor-icon">✦</div>
+      <h3>Let’s grow together</h3>
+      <p>Brands · Manufacturers · Distributors · Local Furniture Makers</p>
+      <span>We welcome product and partnership proposals.</span>
+    </div>
+  </div>
+</section>
+
 <div class="contact"><div class="contactgrid" id="contact"><div><div class="kicker">Stay connected</div><h2>We can't wait to welcome you.</h2><p>Our showroom is currently being prepared. For product enquiries, opening updates or directions, please get in touch.</p><a class="btn" href="mailto:support@sleepandlivings.com?subject=Sleep%20%26%20Living%20Enquiry">Email Sleep &amp; Living</a></div><div class="details"><h3>Sleep &amp; Living</h3><p><strong>Showroom:</strong><br>Mohammadi Road, Near Shyam Rice Mill,<br>Gola Gokarannath, Lakhimpur Kheri,<br>Uttar Pradesh, India</p><p><strong>Email:</strong> <a href="mailto:support@sleepandlivings.com">support@sleepandlivings.com</a></p><p><a href="https://www.google.com/maps/search/?api=1&query=Shyam+Rice+Mill%2C+Mohammadi+Road%2C+Gola+Gokarannath%2C+Lakhimpur+Kheri%2C+Uttar+Pradesh" target="_blank" rel="noopener">Get directions on Google Maps ↗</a></p><p><strong>Status:</strong> Showroom opening soon</p></div></div></div>
 </main><footer>© <span id="year"></span> <strong>Sleep &amp; Living</strong> · Your Bedroom. Your Comfort. Your Lifestyle.</footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
