@@ -1,44 +1,52 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Sleep & Living — mattresses, beds, bedroom furniture and home comfort. Coming soon to Gola Gokarannath, Uttar Pradesh.">
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sleep & Living — mattresses, beds, bedroom furniture and home comfort. Showroom coming soon to Gola Gokarannath, Uttar Pradesh.">
 <title>Sleep & Living | Coming Soon</title>
 <style>
-:root{--teal:#164b4c;--gold:#c6a56a;--cream:#f6f2eb;--ink:#203233}*{box-sizing:border-box}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream)}
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px 22px;background:linear-gradient(135deg,rgba(15,52,53,.96),rgba(22,75,76,.82)),radial-gradient(circle at 75% 25%,#bda47c,transparent 32%),#164b4c;color:white}
-.brand{font-size:clamp(2.1rem,6vw,4.2rem);letter-spacing:.12em;font-weight:700;margin:0 0 12px}
-.tagline{color:#e8d7b6;font-size:clamp(1rem,2.5vw,1.35rem);letter-spacing:.04em;margin:0 0 42px}
-.pill{display:inline-block;border:1px solid var(--gold);color:#f1dfbd;padding:10px 22px;border-radius:30px;letter-spacing:.14em;font-size:.8rem;font-weight:bold}
-h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:25px 0 14px;font-weight:500}
-.intro{max-width:680px;line-height:1.7;color:#f2f2ed;font-size:1.05rem}
-.categories{margin:30px 0;line-height:2;color:#e7d5b2;font-weight:600}
-.contact{background:#fff;width:min(760px,100%);padding:28px 24px;border-radius:16px;color:var(--ink);margin-top:15px;box-shadow:0 12px 35px rgba(0,0,0,.18)}
-.contact h3{margin:0 0 15px;color:var(--teal)}.contact p{line-height:1.6;margin:8px 0}
-a{color:var(--teal);font-weight:bold;text-decoration:none}a:hover{text-decoration:underline}
-footer{text-align:center;padding:22px;font-size:.85rem;color:#d7e0dc}
-</style>
-</head>
-<body>
-<main class="hero">
-<div class="pill">COMING SOON</div>
-<h1 class="brand">SLEEP &amp; LIVING</h1>
-<p class="tagline">Your Bedroom. Your Comfort. Your Lifestyle.</p>
-<h2>Dream in Comfort</h2>
-<p class="intro">A new destination for better sleep and beautiful bedrooms is coming soon.<br>
-Discover mattresses, beds, sofa beds, bedroom furniture and home comfort essentials.</p>
-<div class="categories">MATTRESSES &nbsp; • &nbsp; BEDS &nbsp; • &nbsp; FURNITURE &nbsp; • &nbsp; BEDDING</div>
-<section class="contact">
-<h3>Visit or contact us</h3><p><strong>Sleep &amp; Living</strong></p>
-<p>Mohammadi Road, Near Shyam Rice Mill,<br>Gola Gokarannath, Lakhimpur Kheri, Uttar Pradesh, India</p>
-<p>Email: <a href="mailto:support@sleepandlivings.com">support@sleepandlivings.com</a></p>
-<p><a href="https://www.google.com/maps/search/?api=1&query=Shyam+Rice+Mill%2C+Mohammadi+Road%2C+Gola+Gokarannath%2C+Lakhimpur+Kheri%2C+Uttar+Pradesh" target="_blank" rel="noopener">Get directions on Google Maps</a></p>
-<p>Our showroom is getting ready. Follow us for updates!</p>
-</section>
-<footer>© <span id="year"></span> Sleep &amp; Living. All rights reserved.</footer>
-</main>
+:root{--teal:#164b4c;--deep:#0e3435;--gold:#c6a56a;--cream:#f7f3ec;--ink:#203233}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream)}
+a{text-decoration:none;color:inherit}.top{background:var(--deep);color:#ead9b7;text-align:center;padding:9px;font-size:.78rem;letter-spacing:.1em}
+header{position:sticky;top:0;background:#ffffffef;z-index:5;box-shadow:0 3px 18px #102e2e12}.nav{max-width:1200px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-weight:800;color:var(--teal);letter-spacing:.08em;font-size:1.3rem;white-space:nowrap}.logo small{display:block;font-size:.56rem;color:#987b4d;letter-spacing:.12em;margin-top:4px}
+.menu{display:flex;gap:20px;font-size:.88rem;font-weight:600}.menu a:hover{color:#9b7b46}
+.btn{display:inline-block;padding:13px 21px;border-radius:30px;background:var(--teal);color:white;font-weight:bold;border:1px solid var(--teal)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#173536}.btn.outline{background:transparent;color:white;border-color:#d1d9d3}
+.hero{display:grid;grid-template-columns:1fr 1fr;background:var(--deep);color:white;min-height:570px;overflow:hidden}.copy{padding:70px max(6vw,25px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.pill{border:1px solid var(--gold);border-radius:30px;padding:9px 17px;color:#ead7b2;font-size:.75rem;font-weight:800;letter-spacing:.15em}
+h1{font-size:clamp(2.7rem,5vw,5rem);line-height:1.04;margin:24px 0 18px;letter-spacing:-.04em}h1 span{color:#d7bd8c}.copy p{max-width:540px;line-height:1.8;color:#e3e9e3;font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.heroimg{position:relative;min-height:400px}.heroimg img{width:100%;height:100%;object-fit:cover;animation:zoom 18s alternate infinite}.heroimg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep),transparent 35%),linear-gradient(0deg,#0e343544,transparent)}.caption{position:absolute;z-index:2;bottom:30px;right:25px;background:#fffdf4;color:var(--teal);padding:15px;border-radius:10px;font-weight:bold}
+@keyframes zoom{to{transform:scale(1.08)}}
+.ribbon{overflow:hidden;background:#e9e1d2;padding:18px 0}.track{display:flex;width:max-content;gap:38px;animation:move 28s linear infinite;color:var(--teal);font-weight:800;letter-spacing:.12em}.track span{white-space:nowrap}.track span:after{content:"✦";margin-left:38px;color:#ad8b52}@keyframes move{to{transform:translateX(-50%)}}
+section{max-width:1200px;margin:auto;padding:72px 22px}.head{text-align:center;max-width:680px;margin:0 auto 35px}.kicker{color:#9b7b46;font-weight:800;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase}.head h2,.panel h2{font-size:clamp(2rem,4vw,3rem);color:var(--teal);margin:12px 0}.head p{line-height:1.7;color:#657372}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 10px 30px #123b3b0c;transition:.25s}.card:hover{transform:translateY(-5px)}.card img{height:220px;object-fit:cover;transition:.5s}.card:hover img{transform:scale(1.05)}.info{padding:19px}.info h3{color:var(--teal);margin:0 0 8px}.info p{color:#657372;line-height:1.5;font-size:.9rem}.info b{font-size:.74rem;color:#9b7b46;letter-spacing:.1em}
+.panel{background:linear-gradient(135deg,var(--teal),var(--deep));color:white;border-radius:22px;padding:42px;display:grid;grid-template-columns:1.4fr .6fr;gap:25px;align-items:center}.panel h2{color:white}.panel p{line-height:1.8;color:#dce7df}.stamp{border:1px solid var(--gold);border-radius:18px;padding:25px;text-align:center;color:#ead7b2}.stamp strong{font-size:1.6rem;display:block;margin-bottom:9px}
+.contact{background:white}.contactgrid{max-width:1200px;margin:auto;padding:65px 22px;display:grid;grid-template-columns:1fr 1fr;gap:35px}.contactgrid h2{font-size:2.2rem;color:var(--teal)}.contactgrid p{color:#657372;line-height:1.7}.details{background:var(--cream);padding:27px;border-radius:15px}.details a{color:var(--teal);font-weight:bold}
+footer{background:var(--deep);color:#dce5df;text-align:center;padding:25px;font-size:.85rem}footer strong{color:#e4c995}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.copy{padding:55px 25px}.heroimg{min-height:320px}.heroimg:after{background:linear-gradient(0deg,var(--deep),transparent 35%)}.cards{grid-template-columns:repeat(2,1fr)}.panel,.contactgrid{grid-template-columns:1fr}}
+@media(max-width:600px){.nav{flex-wrap:wrap;padding:14px}.menu{width:100%;overflow:auto;gap:15px;font-size:.8rem}.menu a{white-space:nowrap}.nav .btn{display:none}.copy{padding:45px 20px}.cards{gap:12px}.card img{height:155px}.info{padding:14px}.info h3{font-size:1rem}.info p{font-size:.82rem}section{padding:52px 17px}.panel{padding:25px}.contactgrid{padding:48px 17px}}
+</style></head><body>
+<div class="top">SHOWROOM OPENING SOON · GOLA GOKARANNATH, UTTAR PRADESH</div>
+<header><nav class="nav">
+<a class="logo" href="#home">SLEEP &amp; LIVING<small>YOUR BEDROOM · YOUR COMFORT · YOUR LIFESTYLE</small></a>
+<div class="menu"><a href="#home">Home</a><a href="#collections">Collections</a><a href="#mattresses">Mattresses</a><a href="#beds">Beds</a><a href="#furniture">Furniture</a><a href="#bedding">Bedding</a><a href="#contact">Contact</a></div>
+<a class="btn" href="mailto:support@sleepandlivings.com?subject=Product%20Enquiry">Enquire</a>
+</nav></header>
+<main>
+<div class="hero" id="home"><div class="copy">
+<div class="pill">OUR SHOWROOM IS COMING SOON</div><h1>Make room for<br><span>better living.</span></h1>
+<p>A new destination for restful nights and beautiful bedrooms is on its way. Explore the world of mattresses, beds, sofa beds, bedroom furniture and comfort essentials at Sleep &amp; Living.</p>
+<div class="actions"><a class="btn gold" href="#collections">Explore collections</a><a class="btn outline" href="#contact">Get in touch</a></div>
+</div><div class="heroimg"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=85" alt="Elegant modern bedroom"><div class="caption">A beautiful bedroom begins here ✦</div></div></div>
+<div class="ribbon"><div class="track"><span>BETTER SLEEP</span><span>COMFORTABLE MATTRESSES</span><span>BEAUTIFUL BEDS</span><span>SMART FURNITURE</span><span>BEDDING ESSENTIALS</span><span>BETTER SLEEP</span><span>COMFORTABLE MATTRESSES</span><span>BEAUTIFUL BEDS</span><span>SMART FURNITURE</span><span>BEDDING ESSENTIALS</span></div></div>
+<section id="collections"><div class="head"><div class="kicker">A preview of what's coming</div><h2>Find your bedroom style</h2><p>From a better night's sleep to a complete bedroom refresh, discover the collections we are preparing. Product availability and brands will be announced closer to opening.</p></div>
+<div class="cards">
+<article class="card" id="mattresses"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=900&q=80" alt="Mattress and bedroom" loading="lazy"><div class="info"><h3>Mattresses</h3><p>Comfort, support and a restful night's sleep.</p><b>COMING SOON</b></div></article>
+<article class="card" id="beds"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80" alt="Stylish bed" loading="lazy"><div class="info"><h3>Beds &amp; Bed Frames</h3><p>Beautiful designs for the heart of your bedroom.</p><b>COMING SOON</b></div></article>
+<article class="card" id="furniture"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80" alt="Bedroom furniture" loading="lazy"><div class="info"><h3>Bedroom Furniture</h3><p>Wardrobes, bedside tables and thoughtful storage.</p><b>COMING SOON</b></div></article>
+<article class="card" id="bedding"><img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80" alt="Bedding and accessories" loading="lazy"><div class="info"><h3>Bedding &amp; Accessories</h3><p>Pillows, sheets, toppers and finishing touches.</p><b>COMING SOON</b></div></article>
+</div></section>
+<section><div class="panel"><div><div class="kicker">Something special is taking shape</div><h2>Your bedroom. Reimagined.</h2><p>We are getting our showroom ready to bring comfort, style and practical bedroom solutions together under one roof. Visit us soon for product displays, brand options and custom furniture enquiries.</p><a class="btn gold" href="mailto:support@sleepandlivings.com?subject=Opening%20Updates">Ask for opening updates</a></div><div class="stamp"><strong>COMING SOON</strong>GOLA GOKARANNATH<br><br>YOUR NEW BEDROOM DESTINATION</div></div></section>
+<div class="contact"><div class="contactgrid" id="contact"><div><div class="kicker">Stay connected</div><h2>We can't wait to welcome you.</h2><p>Our showroom is currently being prepared. For product enquiries, opening updates or directions, please get in touch.</p><a class="btn" href="mailto:support@sleepandlivings.com?subject=Sleep%20%26%20Living%20Enquiry">Email Sleep &amp; Living</a></div><div class="details"><h3>Sleep &amp; Living</h3><p><strong>Showroom:</strong><br>Mohammadi Road, Near Shyam Rice Mill,<br>Gola Gokarannath, Lakhimpur Kheri,<br>Uttar Pradesh, India</p><p><strong>Email:</strong> <a href="mailto:support@sleepandlivings.com">support@sleepandlivings.com</a></p><p><a href="https://www.google.com/maps/search/?api=1&query=Shyam+Rice+Mill%2C+Mohammadi+Road%2C+Gola+Gokarannath%2C+Lakhimpur+Kheri%2C+Uttar+Pradesh" target="_blank" rel="noopener">Get directions on Google Maps ↗</a></p><p><strong>Status:</strong> Showroom opening soon</p></div></div></div>
+</main><footer>© <span id="year"></span> <strong>Sleep &amp; Living</strong> · Your Bedroom. Your Comfort. Your Lifestyle.</footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body>
-</html>
+</body></html>
